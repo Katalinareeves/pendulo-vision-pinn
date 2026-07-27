@@ -1,6 +1,6 @@
 # Tracking de un péndulo + red neuronal informada por física (PINN)
 
-Proyecto para el curso Progra 2 (PCFI 261), hecho en colaboración con compañeros.
+Proyecto para el curso Modelos Computacionales para la Física y Astronomía (PCFI 261), hecho en colaboración con compañeros.
 
 A partir de un video de un péndulo oscilando:
 
