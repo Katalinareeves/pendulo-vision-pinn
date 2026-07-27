@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# datos de entrada y salidas generadas, no se versionan
+data/*
+!data/.gitkeep
+outputs/
